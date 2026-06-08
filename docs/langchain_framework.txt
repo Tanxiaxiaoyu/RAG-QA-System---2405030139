@@ -1,0 +1,53 @@
+LangChain是一个用于开发由语言模型驱动的应用程序的框架。它提供了丰富的组件和工具，简化了构建复杂LLM应用的过程。
+
+LangChain的核心概念：
+1. Chains（链）：将多个组件组合在一起，完成复杂任务
+2. Agents（代理）：使用语言模型作为推理引擎，自主决定行动
+3. Memory（记忆）：在对话或任务过程中保存状态
+4. Prompts（提示词）：管理和优化提示词
+5. Indexes（索引）：连接语言模型与自定义数据
+
+LangChain的主要模块：
+- langchain-core：基础抽象和核心功能
+- langchain-community：第三方集成
+- langchain：传统链、代理等
+- langchain-[partner]：特定合作伙伴的集成
+
+LangChain的文档加载器：
+- PyPDFLoader：加载PDF文档
+- Docx2txtLoader：加载Word文档
+- TextLoader：加载纯文本文档
+- WebBaseLoader：加载网页内容
+- DirectoryLoader：批量加载目录中的文档
+
+LangChain的文本分割器：
+- RecursiveCharacterTextSplitter：递归字符分割，最常用
+- CharacterTextSplitter：按字符分割
+- TokenTextSplitter：按Token分割
+- MarkdownTextSplitter：针对Markdown文档优化
+
+LangChain的向量存储：
+- Chroma：本地向量数据库
+- FAISS：Facebook AI相似度搜索
+- Pinecone：云向量数据库
+- Weaviate：开源向量数据库
+
+LangChain的链类型：
+- LLMChain：最基础的链，连接提示词模板和LLM
+- RetrievalQA：问答链，结合检索器和LLM
+- ConversationalRetrievalChain：对话式问答链，支持对话历史
+- SequentialChain：顺序链，按顺序执行多个链
+
+使用LangChain构建RAG系统的步骤：
+1. 加载文档：使用合适的Loader加载文档
+2. 分割文档：使用TextSplitter分割文档
+3. 创建向量存储：使用Embedding将文档向量化
+4. 创建检索器：从向量存储创建检索器
+5. 构建问答链：使用ConversationalRetrievalChain
+6. 问答：调用链进行问答
+
+LangChain的优势：
+- 组件化：灵活组合各种组件
+- 丰富的集成：支持多种LLM、向量数据库等
+- 活跃的社区：持续更新和改进
+- 详细的文档：学习资源丰富
